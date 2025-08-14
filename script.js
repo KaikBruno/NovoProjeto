@@ -1,4 +1,4 @@
 function mudarTexto(){
 
-    document.getElementById("titulo").innerHTML = "Você clicou no botão!"
+    document.getElementById("titulo").innerHTML = "Você Fez uma correção(hotfix)!"
 }
